@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sandeep | Portfolio</title>
+
+  <style>
+    /* ---------- RESET ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background: #0e0e0e;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ---------- GLOBAL ---------- */
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1.5rem;
+    }
+
+    section {
+      margin-bottom: 4rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: #b5b5b5;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      border-bottom: 1px solid #222;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: #7c7cff;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+
+    .hero span {
+      color: #7c7cff;
+    }
+
+    .cta {
+      margin-top: 1.5rem;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .btn {
+      padding: 0.8rem 1.4rem;
+      border-radius: 8px;
+      border: 1px solid #7c7cff;
+      background: transparent;
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .btn.primary {
+      background: #7c7cff;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: #6a6aff;
+    }
+
+    .hero-card {
+      background: #151515;
+      border-radius: 16px;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #7c7cff, #ff6ec4);
+      margin: auto;
+      display: grid;
+      place-items: center;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+
+    .skill {
+      padding: 0.4rem 0.9rem;
+      background: #1c1c1c;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+
+    /* ---------- PROJECTS ---------- */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .project-card {
+      background: #151515;
+      border-radius: 14px;
+      padding: 1.5rem;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      background: #1f1f1f;
+    }
+
+    .project-card h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact {
+      text-align: center;
+    }
+
+    .contact a {
+      color: #7c7cff;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      text-align: center;
+      padding: 2rem 0;
+      color: #666;
+      font-size: 0.85rem;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 2.4rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Sandeep</div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="container hero">
+    <div>
+      <h1>Hi, I'm <span>Sandeep</span><br>Full-Stack Developer</h1>
+      <p>
+        I build scalable backend-heavy web applications, real-time systems,
+        and clean user interfaces with strong architectural thinking.
+      </p>
+
+      <div class="cta">
+        <a class="btn primary" href="#">View Projects</a>
+        <a class="btn" href="#">GitHub</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="avatar">S</div>
+      <p style="margin-top:1rem;">CS Student • Developer • Builder</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="container">
+    <h2>About Me</h2>
+    <p>
+      I’m a computer science student passionate about backend systems,
+      distributed architectures, and building products that feel real —
+      not just academic projects.
+    </p>
+
+    <div class="skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">TypeScript</span>
+      <span class="skill">React</span>
+      <span class="skill">Node.js</span>
+      <span class="skill">PostgreSQL</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="container">
+    <h2>Projects</h2>
+
+    <div class="projects">
+      <div class="project-card">
+        <h3>Ink Blog</h3>
+        <p>Full-stack blogging platform with authentication and edge backend.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Habit Tracker</h3>
+        <p>Backend-focused habit tracking system with analytics.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Real-Time App</h3>
+        <p>Collaborative system using WebSockets and state synchronization.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="container contact">
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:sandeep@example.com">sandeep@example.com</a><br>
+      GitHub: <a href="#">github.com/sandeep</a>
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Sandeep. Built with HTML & CSS.
+  </footer>
+
+</body>
+</html>
